@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "signature": "edb5658982dbc818fa987d1bb6529568ddad21bfb6b9cdee2fcfbb3c2c4dfc74",
+  "results": {
+    "af278db5688b2e28f49a": {
+      "pair_id": "af278db5688b2e28f49a",
+      "model": "qwen2.5:3b",
+      "assessed_at": "2026-11-27T11:49:04+00:00",
+      "assessment": "not_comparable",
+      "summary": "Different papers, different models and datasets.",
+      "comparability": "not_comparable",
+      "reasoning": "No shared dataset or model for comparison.",
+      "missing_context": "Both sentences describe experiments but do not provide enough details to compare.",
+      "human_status": "not_reviewed",
+      "human_notes": "",
+      "source_a": {
+        "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+        "title": "Corrective Retrieval Augmented Generation",
+        "filename": "2401.15884v3.pdf",
+        "page_number": 1,
+        "chunk_number": 1,
+        "text": "Experiments on four datasets covering short- and long-form generation tasks show that CRAG can significantly improve the performance of RAG-based approaches."
+      },
+      "source_b": {
+        "paper_id": "3f4476f10326359970bf6efe85571cbd862de1ac3263d01a89e0a7f9fda37856",
+        "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+        "filename": "2310.11511v1.pdf",
+        "page_number": 1,
+        "chunk_number": 1,
+        "text": "Experiments show that SELF-[cs.CL] RAG (7B and 13B parameters) significantly outperforms state-of-the-art LLMs and retrieval-augmented models on a diverse set of tasks."
+      },
+      "synthetic_demo": false,
+      "explicit_shared_context": {},
+      "quality_flags": []
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "signature": "b8d6c6c13669fcde834d32cb7e763aa0121e9441b4efb163cd7b0e88e3fead8a",
+  "results": {
+    "36d752c6f31a3abbfe52": {
+      "pair_id": "36d752c6f31a3abbfe52",
+      "model": "qwen2.5:3b",
+      "assessed_at": "2026-12-01T09:39:19+00:00",
+      "assessment": "potential_conflict",
+      "summary": "Both sentences claim Method Alpha's performance change but in opposite directions.",
+      "comparability": "not_comparable",
+      "reasoning": "Different claims about accuracy change, no shared setup, dataset, or metric.",
+      "missing_context": "No shared baseline, setup, or dataset details provided.",
+      "human_status": "not_reviewed",
+      "human_notes": "",
+      "source_a": {
+        "paper_id": "9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+        "title": "Method Alpha Toy Benchmark: A Synthetic Negative Claim",
+        "filename": "demo_04_toy_negative.pdf",
+        "page_number": 1,
+        "chunk_number": 1,
+        "text": "3 Results Our fictional experiment reports that Method Alpha reduces accuracy by 10 points versus Baseline B on Dataset Z under Setup S."
+      },
+      "source_b": {
+        "paper_id": "430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+        "title": "Method Alpha Toy Benchmark: A Synthetic Positive Claim",
+        "filename": "demo_03_toy_positive.pdf",
+        "page_number": 1,
+        "chunk_number": 1,
+        "text": "3 Results Our fictional experiment reports that Method Alpha improves accuracy by 10 points versus Baseline B on Dataset Z under Setup S."
+      },
+      "synthetic_demo": true,
+      "explicit_shared_context": {
+        "dataset": "Z",
+        "baseline": "B",
+        "setup": "S",
+        "metric": "accuracy"
+      },
+      "quality_flags": [
+        "The model discounted an explicitly shared dataset, baseline, setup and metric. Its comparability reasoning may be inconsistent; review the original papers.",
+        "The model marked a potential conflict while describing the pair as not comparable."
+      ]
+    }
+  }
+}

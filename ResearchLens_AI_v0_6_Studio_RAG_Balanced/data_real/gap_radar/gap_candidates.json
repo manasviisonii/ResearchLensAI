@@ -1,0 +1,1032 @@
+{
+  "version": 1,
+  "created_at": "2026-11-26T11:19:59+00:00",
+  "signature": "c7241257782f418862a7879935a8dc7d62ae5560c7faa651ee7c661677fa544a",
+  "graph_signature": "edb5658982dbc818fa987d1bb6529568ddad21bfb6b9cdee2fcfbb3c2c4dfc74",
+  "corpus_papers": 3,
+  "synthetic_papers": 0,
+  "mode": "Heuristic limitation cues and graph term coverage (no trained gap classifier)",
+  "warning": "These are corpus-limited prompts for human review, not proven research gaps or global novelty claims.",
+  "limitations_extracted": 38,
+  "candidates": [
+    {
+      "id": "lim:004ae396f8f4daeb",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 8,
+          "chunk_number": 20,
+          "quote": "Compared with the current state-of-the- art Self-RAG, Self-CRAG outperformed it by margins of 20.0% accuracy on PopQA, 36.9% FactScore on Biography, and 4.0% accuracy on Arc-Challenge when based on LLaMA2-hf-7b, as well as by margins of 6.9% accuracy on PopQA, 5.0% FactScore on Biography, and 2.4% accuracy on PubHealth, when based on SelfRAG-LLaMA2- 7b.",
+          "synthetic_demo": false,
+          "terms": [
+            "accuracy",
+            "arc-challenge",
+            "based",
+            "biography",
+            "compared",
+            "current",
+            "factscore",
+            "llama2-hf-7b",
+            "margins",
+            "outperformed",
+            "popqa",
+            "pubhealth",
+            "self-crag",
+            "self-rag",
+            "selfrag-llama2-",
+            "state-of-the-",
+            "well"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:1ddcb486ece93d45",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 6,
+          "chunk_number": 15,
+          "quote": "Therefore, it is extremely important to seek complementary external knowledge if the retrieved results are all assumed irrelevant, and we consider a system that knows what it doesn’t know and what it cannot answer to be more intelligent than one that clings to limited knowledge and is incapable of seeking external knowledge.",
+          "synthetic_demo": false,
+          "terms": [
+            "answer",
+            "assumed",
+            "cannot",
+            "clings",
+            "complementary",
+            "consider",
+            "doesn",
+            "external",
+            "extremely",
+            "important",
+            "incapable",
+            "intelligent",
+            "irrelevant",
+            "know",
+            "knowledge",
+            "knows",
+            "limited",
+            "retrieved",
+            "seek",
+            "seeking",
+            "therefore"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:1edc102bf195daa5",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "af5c8aa51d9e38cbc584eeb82b2494a2cad41d7eb6dab2d90eb39ce9c2ec6628",
+          "paper_title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "filename": "2005.11401v4.pdf",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "However, their ability to access and precisely manipulate knowl-[cs.CL] edge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-speciﬁc architectures.",
+          "synthetic_demo": false,
+          "terms": [
+            "ability",
+            "access",
+            "architectures",
+            "behind",
+            "edge",
+            "hence",
+            "however",
+            "knowl-",
+            "knowledge-intensive",
+            "lags",
+            "limited",
+            "manipulate",
+            "performance",
+            "precisely",
+            "task-speci",
+            "tasks"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:2ce1a86fc2615158",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "3f4476f10326359970bf6efe85571cbd862de1ac3263d01a89e0a7f9fda37856",
+          "paper_title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+          "filename": "2310.11511v1.pdf",
+          "page_number": 20,
+          "chunk_number": 52,
+          "quote": "On PopQA, where question and answer pairs are created based on WikiData in 2022, we found that the 2018 Wikipedia sometimes lacks articles about some entities that have been more recently added to Wikipedia.",
+          "synthetic_demo": false,
+          "terms": [
+            "added",
+            "answer",
+            "articles",
+            "based",
+            "created",
+            "entities",
+            "found",
+            "lacks",
+            "pairs",
+            "popqa",
+            "question",
+            "recently",
+            "sometimes",
+            "wikidata",
+            "wikipedia"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:2f2d80963f4c28a0",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 2,
+          "chunk_number": 4,
+          "quote": "For the latter two actions, large-scale web searches (Piktus et al., 2021; Komeili et al., 2022) are integrated as a strategic extension, since retrieval from static and limited corpora can only return sub-optimal documents in terms of scope and diversity.",
+          "synthetic_demo": false,
+          "terms": [
+            "actions",
+            "corpora",
+            "diversity",
+            "documents",
+            "extension",
+            "integrated",
+            "komeili",
+            "large-scale",
+            "latter",
+            "limited",
+            "piktus",
+            "return",
+            "scope",
+            "searches",
+            "since",
+            "static",
+            "strategic",
+            "sub-optimal",
+            "terms"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:33c4363582c90c21",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 15,
+          "chunk_number": 39,
+          "quote": "Arc-Challenge (Bhakthavatsalam et al., 2021) is a multiple-choice question task about some daily commonsense science phenomena.",
+          "synthetic_demo": false,
+          "terms": [
+            "arc-challenge",
+            "bhakthavatsalam",
+            "commonsense",
+            "daily",
+            "multiple-choice",
+            "phenomena",
+            "question",
+            "science",
+            "task"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:38ad9b8d5ef7493a",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 6,
+          "chunk_number": 16,
+          "quote": "5.1 Tasks, Datasets and Metrics CRAG was evaluated on four datasets, including PopQA (Mallen et al., 2023) (short-form gener- ation), Biography (Min et al., 2023) (long-form generation), PubHealth (Zhang et al., 2023a) (true- or-false question), and Arc-Challenge (Bhaktha- vatsalam et al., 2021) (multiple-choice question).",
+          "synthetic_demo": false,
+          "terms": [
+            "arc-challenge",
+            "ation",
+            "bhaktha-",
+            "biography",
+            "crag",
+            "datasets",
+            "evaluated",
+            "four",
+            "gener-",
+            "generation",
+            "including",
+            "long-form",
+            "mallen",
+            "metrics",
+            "multiple-choice",
+            "or-false",
+            "popqa",
+            "pubhealth",
+            "question",
+            "short-form",
+            "tasks",
+            "true-",
+            "vatsalam",
+            "zhang"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:3d9a56da804207f8",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "3f4476f10326359970bf6efe85571cbd862de1ac3263d01a89e0a7f9fda37856",
+          "paper_title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+          "filename": "2310.11511v1.pdf",
+          "page_number": 20,
+          "chunk_number": 52,
+          "quote": "Recent or concurrent work studies instruction-tuning of retrieval systems (Asai et al., 2023b) or joint training of retrieval and LM components (Lin et al., 2023), while we leave exploring the effectivess of such appraoches for future work.",
+          "synthetic_demo": false,
+          "terms": [
+            "appraoches",
+            "asai",
+            "components",
+            "concurrent",
+            "effectivess",
+            "exploring",
+            "instruction-tuning",
+            "joint",
+            "leave",
+            "recent",
+            "training"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:4c7e6e65588ac84d",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 6,
+          "chunk_number": 15,
+          "quote": "On the contrary, even if a system knows that the existing knowledge cannot solve the problem, but still sticks to the limited knowledge corpus, it will only give a fabricated fact in the end, which is called hallucination..",
+          "synthetic_demo": false,
+          "terms": [
+            "called",
+            "cannot",
+            "contrary",
+            "corpus",
+            "even",
+            "existing",
+            "fabricated",
+            "fact",
+            "give",
+            "hallucination",
+            "knowledge",
+            "knows",
+            "limited",
+            "problem",
+            "solve",
+            "sticks",
+            "will"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:50ca5a8aa1858902",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 6,
+          "chunk_number": 17,
+          "quote": "evaluated on four datasets, including PopQA (Mallen et al., 2023) (short-form gener- ation), Biography (Min et al., 2023) (long-form generation), PubHealth (Zhang et al., 2023a) (true- or-false question), and Arc-Challenge (Bhaktha- vatsalam et al., 2021) (multiple-choice question).",
+          "synthetic_demo": false,
+          "terms": [
+            "arc-challenge",
+            "ation",
+            "bhaktha-",
+            "biography",
+            "datasets",
+            "evaluated",
+            "four",
+            "gener-",
+            "generation",
+            "including",
+            "long-form",
+            "mallen",
+            "multiple-choice",
+            "or-false",
+            "popqa",
+            "pubhealth",
+            "question",
+            "short-form",
+            "true-",
+            "vatsalam",
+            "zhang"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:577f977db082ac04",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 6,
+          "chunk_number": 16,
+          "quote": "important to seek complementary external knowledge if the retrieved results are all assumed irrelevant, and we consider a system that knows what it doesn’t know and what it cannot answer to be more intelligent than one that clings to limited knowledge and is incapable of seeking external knowledge.",
+          "synthetic_demo": false,
+          "terms": [
+            "answer",
+            "assumed",
+            "cannot",
+            "clings",
+            "complementary",
+            "consider",
+            "doesn",
+            "external",
+            "important",
+            "incapable",
+            "intelligent",
+            "irrelevant",
+            "know",
+            "knowledge",
+            "knows",
+            "limited",
+            "retrieved",
+            "seek",
+            "seeking"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:5a04299fb93e8fea",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 16,
+          "chunk_number": 42,
+          "quote": "B.5 Results on PubHealth and Arc-Challenge It is worth mentioning that the performance on PubHealth based on LLaMA2-hf-7b was much worse than others.",
+          "synthetic_demo": false,
+          "terms": [
+            "arc-challenge",
+            "based",
+            "llama2-hf-7b",
+            "mentioning",
+            "much",
+            "others",
+            "performance",
+            "pubhealth",
+            "worse",
+            "worth"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:5da51c8e6faa62c4",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 8,
+          "chunk_number": 20,
+          "quote": "Specifically, as shown in table 1, CRAG outper- formed RAG by margins of 7.0% accuracy on PopQA, 14.9% FactScore on Biography, 36.6% accuracy on PubHealth, and 15.4% accuracy on Arc-Challenge when based on SelfRAG-LLaMA2- 7b, as well as by margins of 4.4% accuracy on PopQA, 2.8% FactScore on Biography, and 10.3% on Arc-Challenge when based on LLaMA2- hf-7b.",
+          "synthetic_demo": false,
+          "terms": [
+            "accuracy",
+            "arc-challenge",
+            "based",
+            "biography",
+            "crag",
+            "factscore",
+            "formed",
+            "hf-7b",
+            "llama2-",
+            "margins",
+            "outper-",
+            "popqa",
+            "pubhealth",
+            "selfrag-llama2-",
+            "specifically",
+            "table",
+            "well"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:5edf3bba07966c3b",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "af5c8aa51d9e38cbc584eeb82b2494a2cad41d7eb6dab2d90eb39ce9c2ec6628",
+          "paper_title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "filename": "2005.11401v4.pdf",
+          "page_number": 12,
+          "chunk_number": 32,
+          "quote": "TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension.",
+          "synthetic_demo": false,
+          "terms": [
+            "challenge",
+            "comprehension",
+            "distantly",
+            "large",
+            "reading",
+            "scale",
+            "supervised",
+            "triviaqa"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:650fc892b98b9f6e",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 15,
+          "chunk_number": 40,
+          "quote": "Specifically, they were set as (0.59, -0.99) in PopQA, (0.5, -0.91) in PubQA and Arc- Challenge, as well as (0.95, -0.91) in Biography.",
+          "synthetic_demo": false,
+          "terms": [
+            "arc-",
+            "biography",
+            "challenge",
+            "popqa",
+            "pubqa",
+            "specifically",
+            "they",
+            "well"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:66e293da49bbb504",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "af5c8aa51d9e38cbc584eeb82b2494a2cad41d7eb6dab2d90eb39ce9c2ec6628",
+          "paper_title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "filename": "2005.11401v4.pdf",
+          "page_number": 9,
+          "chunk_number": 25,
+          "quote": "This said, RAG techniques may work well in these settings, and could represent promising future work.",
+          "synthetic_demo": false,
+          "terms": [
+            "promising",
+            "represent",
+            "said",
+            "settings",
+            "techniques",
+            "well"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:6b6e184f17b300a9",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "3f4476f10326359970bf6efe85571cbd862de1ac3263d01a89e0a7f9fda37856",
+          "paper_title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+          "filename": "2310.11511v1.pdf",
+          "page_number": 11,
+          "chunk_number": 32,
+          "quote": "ETHICAL CONCERNS This work aims to improve the factuality of LLM outputs, the lack of which continues to cause nu- merous real-world problems (e.g., spread of misinformation and provision of incorrect and dangerous advice).",
+          "synthetic_demo": false,
+          "terms": [
+            "advice",
+            "aims",
+            "cause",
+            "concerns",
+            "continues",
+            "dangerous",
+            "ethical",
+            "factuality",
+            "improve",
+            "incorrect",
+            "lack",
+            "merous",
+            "misinformation",
+            "outputs",
+            "problems",
+            "provision",
+            "real-world",
+            "spread"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:80aabe9cbbab4d55",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 10,
+          "chunk_number": 27,
+          "quote": "How to eliminate this external evaluator and equip LLMs with better retrieval evaluation capabilities will be our future work.",
+          "synthetic_demo": false,
+          "terms": [
+            "better",
+            "capabilities",
+            "eliminate",
+            "equip",
+            "evaluation",
+            "evaluator",
+            "external",
+            "llms",
+            "will"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:8858237d329d8004",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 10,
+          "chunk_number": 26,
+          "quote": "The results in Table 5 show that consistently supplementing RAG or Self-RAG with web search knowledge can improve the performance in most cases (except Self-RAG w. web using the original LLaMA2 model), though the improvement remains limited.",
+          "synthetic_demo": false,
+          "terms": [
+            "cases",
+            "consistently",
+            "except",
+            "improve",
+            "improvement",
+            "knowledge",
+            "limited",
+            "llama2",
+            "original",
+            "performance",
+            "remains",
+            "search",
+            "self-rag",
+            "show",
+            "supplementing",
+            "table",
+            "though"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:8d942336c41fb6b1",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 6,
+          "chunk_number": 17,
+          "quote": "Following previous work, accuracy was adopted as the evaluation metric for PopQA, PubHealth, and Arc-Challenge.",
+          "synthetic_demo": false,
+          "terms": [
+            "accuracy",
+            "adopted",
+            "arc-challenge",
+            "evaluation",
+            "following",
+            "metric",
+            "popqa",
+            "previous",
+            "pubhealth"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:903511afd25b8ec5",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 2,
+          "chunk_number": 6,
+          "quote": "Thus, it is obvious that the lack of accurate and specific knowledge can lead to misleading or even inaccurate generation, which will severely hurt the experience of users in most practical applications.",
+          "synthetic_demo": false,
+          "terms": [
+            "accurate",
+            "applications",
+            "even",
+            "experience",
+            "generation",
+            "hurt",
+            "inaccurate",
+            "knowledge",
+            "lack",
+            "lead",
+            "misleading",
+            "obvious",
+            "practical",
+            "severely",
+            "specific",
+            "thus",
+            "users",
+            "will"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:9440b854cf6709b8",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 11,
+          "chunk_number": 29,
+          "quote": "Think you have solved direct-answer question answering? try arc-da, the direct-answer AI2 reasoning challenge.",
+          "synthetic_demo": false,
+          "terms": [
+            "answering",
+            "arc-da",
+            "challenge",
+            "direct-answer",
+            "question",
+            "reasoning",
+            "solved",
+            "think"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:95aac648dcddf239",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "3f4476f10326359970bf6efe85571cbd862de1ac3263d01a89e0a7f9fda37856",
+          "paper_title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+          "filename": "2310.11511v1.pdf",
+          "page_number": 8,
+          "chunk_number": 24,
+          "quote": "However, we found that these baselines provide limited solutions for tasks where we cannot simply copy or extract sub-strings of retrieved passages.",
+          "synthetic_demo": false,
+          "terms": [
+            "baselines",
+            "cannot",
+            "copy",
+            "extract",
+            "found",
+            "however",
+            "limited",
+            "passages",
+            "provide",
+            "retrieved",
+            "simply",
+            "solutions",
+            "sub-strings",
+            "tasks"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:99365f3e4401dcec",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 2,
+          "chunk_number": 5,
+          "quote": "Results on four datasets of PopQA (Mallen et al., 2023), Biog- raphy (Min et al., 2023), Pub Health (Zhang et al., 2023a), and Arc-Challenge (Bhakthavatsalam et al., 2021) show that CRAG can significantly improve the performance of standard RAG and state-of-the- art Self-RAG, demonstrating its generalizability across both short- and long-form generation tasks.",
+          "synthetic_demo": false,
+          "terms": [
+            "arc-challenge",
+            "bhakthavatsalam",
+            "biog-",
+            "both",
+            "crag",
+            "datasets",
+            "demonstrating",
+            "four",
+            "generalizability",
+            "generation",
+            "health",
+            "improve",
+            "long-form",
+            "mallen",
+            "performance",
+            "popqa",
+            "raphy",
+            "self-rag",
+            "short-",
+            "show",
+            "significantly",
+            "standard",
+            "state-of-the-",
+            "tasks",
+            "zhang"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    },
+    {
+      "id": "lim:a1bfdc7730a85056",
+      "kind": "Stated limitation / open question",
+      "title": "Review this source-stated limitation",
+      "observation": "One uploaded paper contains a limitation or open-question cue. Read the supporting passage to decide whether it describes a genuine research limitation.",
+      "suggested_question": "Does this limitation remain relevant when compared with other papers in the uploaded collection?",
+      "paper_count": 1,
+      "coverage_count": 1,
+      "score": 1.0,
+      "score_explanation": "Evidence count: 1 source passage. Not a novelty or accuracy probability.",
+      "evidence": [
+        {
+          "paper_id": "e50c9fb788b33e4564ecf15605698a81d080316f3a4a61fd2173a3cd14d76653",
+          "paper_title": "Corrective Retrieval Augmented Generation",
+          "filename": "2401.15884v3.pdf",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "Since retrieval from static and limited corpora can only return sub- optimal documents, large-scale web searches are utilized as an extension for augmenting the retrieval results.",
+          "synthetic_demo": false,
+          "terms": [
+            "augmenting",
+            "corpora",
+            "documents",
+            "extension",
+            "large-scale",
+            "limited",
+            "optimal",
+            "return",
+            "searches",
+            "since",
+            "static",
+            "sub-",
+            "utilized"
+          ]
+        }
+      ],
+      "synthetic_demo": false,
+      "review_status": "not_reviewed"
+    }
+  ]
+}

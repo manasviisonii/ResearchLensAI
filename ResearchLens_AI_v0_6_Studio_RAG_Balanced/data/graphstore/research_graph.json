@@ -1,0 +1,1234 @@
+{
+  "version": 1,
+  "signature": "b8d6c6c13669fcde834d32cb7e763aa0121e9441b4efb163cd7b0e88e3fead8a",
+  "created_at": "2026-12-01T09:38:34+00:00",
+  "mode": "Dictionary matching + literal claim candidates (unverified)",
+  "extra_terms": [],
+  "include_claims": true,
+  "nodes": [
+    {
+      "id": "claim:6a7e40d9f6c0eb99",
+      "kind": "Candidate claim",
+      "label": "1 Introduction A document intelligence platform should allow users to check the source of every generated answ…",
+      "full_text": "1 Introduction A document intelligence platform should allow users to check the source of every generated answer.",
+      "status": "UNVERIFIED",
+      "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a"
+    },
+    {
+      "id": "claim:c78e888fa6c48f00",
+      "kind": "Candidate claim",
+      "label": "1 Introduction Retrieval can help a question-answering system locate passages before it generates a response.",
+      "full_text": "1 Introduction Retrieval can help a question-answering system locate passages before it generates a response.",
+      "status": "UNVERIFIED",
+      "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c"
+    },
+    {
+      "id": "claim:2d8524d591d5cf4e",
+      "kind": "Candidate claim",
+      "label": "3 Results Our fictional experiment reports that Method Alpha improves accuracy by 10 points versus Baseline B …",
+      "full_text": "3 Results Our fictional experiment reports that Method Alpha improves accuracy by 10 points versus Baseline B on Dataset Z under Setup S.",
+      "status": "UNVERIFIED",
+      "paper_id": "430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f"
+    },
+    {
+      "id": "claim:42b942a8a4d2da93",
+      "kind": "Candidate claim",
+      "label": "3 Results Our fictional experiment reports that Method Alpha reduces accuracy by 10 points versus Baseline B o…",
+      "full_text": "3 Results Our fictional experiment reports that Method Alpha reduces accuracy by 10 points versus Baseline B on Dataset Z under Setup S.",
+      "status": "UNVERIFIED",
+      "paper_id": "9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e"
+    },
+    {
+      "id": "claim:383de0e5b6e4802a",
+      "kind": "Candidate claim",
+      "label": "5 Discussion When two studies use different datasets, they may report different outcomes without directly cont…",
+      "full_text": "5 Discussion When two studies use different datasets, they may report different outcomes without directly contradicting each other.",
+      "status": "UNVERIFIED",
+      "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a"
+    },
+    {
+      "id": "claim:f4a9cc5ae5263676",
+      "kind": "Candidate claim",
+      "label": "5 Results Fictional observation: a page-grounded extraction pipeline makes it easier to inspect which PDF page…",
+      "full_text": "5 Results Fictional observation: a page-grounded extraction pipeline makes it easier to inspect which PDF page supports each retrieved passage.",
+      "status": "UNVERIFIED",
+      "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c"
+    },
+    {
+      "id": "claim:e026c6db1dce2708",
+      "kind": "Candidate claim",
+      "label": "7 Conclusion A future retrieval-based assistant could combine document evidence with graph relationships and h…",
+      "full_text": "7 Conclusion A future retrieval-based assistant could combine document evidence with graph relationships and human-checkable citations.",
+      "status": "UNVERIFIED",
+      "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a"
+    },
+    {
+      "id": "claim:0be08faa3b43e12a",
+      "kind": "Candidate claim",
+      "label": "7 Conclusion This synthetic document demonstrates the complete ingestion path from PDF pages to source-indexed…",
+      "full_text": "7 Conclusion This synthetic document demonstrates the complete ingestion path from PDF pages to source-indexed chunks.",
+      "status": "UNVERIFIED",
+      "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c"
+    },
+    {
+      "id": "claim:8459c3795f8d9010",
+      "kind": "Candidate claim",
+      "label": "A responsible contradiction detector should compare methods, metrics, and experimental conditions.",
+      "full_text": "A responsible contradiction detector should compare methods, metrics, and experimental conditions.",
+      "status": "UNVERIFIED",
+      "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a"
+    },
+    {
+      "id": "claim:2bfdd8dfc93d6e3b",
+      "kind": "Candidate claim",
+      "label": "FICTIONAL SOFTWARE DEMO - NOT SCIENTIFIC EVIDENCE Method Alpha Toy Benchmark: A Synthetic Negative Claim Abstr…",
+      "full_text": "FICTIONAL SOFTWARE DEMO - NOT SCIENTIFIC EVIDENCE Method Alpha Toy Benchmark: A Synthetic Negative Claim Abstract This purely invented document demonstrates how ResearchLens matches and compares claims from separate PDFs.",
+      "status": "UNVERIFIED",
+      "paper_id": "9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e"
+    },
+    {
+      "id": "claim:16a01198bd54bdc7",
+      "kind": "Candidate claim",
+      "label": "FICTIONAL SOFTWARE DEMO - NOT SCIENTIFIC EVIDENCE Method Alpha Toy Benchmark: A Synthetic Positive Claim Abstr…",
+      "full_text": "FICTIONAL SOFTWARE DEMO - NOT SCIENTIFIC EVIDENCE Method Alpha Toy Benchmark: A Synthetic Positive Claim Abstract This purely invented document demonstrates how ResearchLens matches and compares claims from separate PDFs.",
+      "status": "UNVERIFIED",
+      "paper_id": "430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f"
+    },
+    {
+      "id": "claim:bd102140d7833dda",
+      "kind": "Candidate claim",
+      "label": "Identifying a gap within uploaded papers cannot prove global research novelty.",
+      "full_text": "Identifying a gap within uploaded papers cannot prove global research novelty.",
+      "status": "UNVERIFIED",
+      "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a"
+    },
+    {
+      "id": "claim:9caafa4bdc783164",
+      "kind": "Candidate claim",
+      "label": "It illustrates how results tables should link to their original text and experimental conditions.",
+      "full_text": "It illustrates how results tables should link to their original text and experimental conditions.",
+      "status": "UNVERIFIED",
+      "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a"
+    },
+    {
+      "id": "claim:424efa156ff6e4da",
+      "kind": "Candidate claim",
+      "label": "It proposes separating entity extraction from claim verification.",
+      "full_text": "It proposes separating entity extraction from claim verification.",
+      "status": "UNVERIFIED",
+      "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a"
+    },
+    {
+      "id": "claim:a07686c09e6f0f93",
+      "kind": "Candidate claim",
+      "label": "Limitations include missing sections, nonstandard PDF layout, biased retrieval samples, and a limited paper co…",
+      "full_text": "Limitations include missing sections, nonstandard PDF layout, biased retrieval samples, and a limited paper collection.",
+      "status": "UNVERIFIED",
+      "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a"
+    },
+    {
+      "id": "claim:f3f6d0fb46838a15",
+      "kind": "Candidate claim",
+      "label": "Neither method alone guarantees that a generated scientific claim is true.",
+      "full_text": "Neither method alone guarantees that a generated scientific claim is true.",
+      "status": "UNVERIFIED",
+      "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c"
+    },
+    {
+      "id": "claim:c851f7483af5d738",
+      "kind": "Candidate claim",
+      "label": "Retrieval is treated as an evidence selection step, not a guarantee of truth.",
+      "full_text": "Retrieval is treated as an evidence selection step, not a guarantee of truth.",
+      "status": "UNVERIFIED",
+      "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a"
+    },
+    {
+      "id": "claim:ae4c4d85f6bccb85",
+      "kind": "Candidate claim",
+      "label": "The design limitations include multi-column PDF extraction, image-only PDFs, inaccurate metadata, and the risk…",
+      "full_text": "The design limitations include multi-column PDF extraction, image-only PDFs, inaccurate metadata, and the risk of confusing lexical matching with factual evidence.",
+      "status": "UNVERIFIED",
+      "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c"
+    },
+    {
+      "id": "claim:206017c3ed279962",
+      "kind": "Candidate claim",
+      "label": "The follow-up design proposes dense vector embeddings and a citation-aware response generator.",
+      "full_text": "The follow-up design proposes dense vector embeddings and a citation-aware response generator.",
+      "status": "UNVERIFIED",
+      "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c"
+    },
+    {
+      "id": "claim:87e7b6c4d80cb170",
+      "kind": "Candidate claim",
+      "label": "The word retrieval appears repeatedly so that a reader can test the ResearchLens Search Text feature.",
+      "full_text": "The word retrieval appears repeatedly so that a reader can test the ResearchLens Search Text feature.",
+      "status": "UNVERIFIED",
+      "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c"
+    },
+    {
+      "id": "claim:fc8cdcc26e944df4",
+      "kind": "Candidate claim",
+      "label": "This fictional study describes a basic retrieval pipeline and discusses whether retrieval provenance could imp…",
+      "full_text": "This fictional study describes a basic retrieval pipeline and discusses whether retrieval provenance could improve answer inspection.",
+      "status": "UNVERIFIED",
+      "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c"
+    },
+    {
+      "id": "entity:concept:c8c77a5df9418fa5",
+      "kind": "Concept",
+      "label": "claim"
+    },
+    {
+      "id": "entity:concept:cc79aceda5998aca",
+      "kind": "Concept",
+      "label": "contradiction"
+    },
+    {
+      "id": "entity:concept:487a4fefc0db040d",
+      "kind": "Concept",
+      "label": "document intelligence"
+    },
+    {
+      "id": "entity:concept:9b65a80b0dbb7c65",
+      "kind": "Concept",
+      "label": "embedding"
+    },
+    {
+      "id": "entity:concept:927bcc0b11cb6f9e",
+      "kind": "Concept",
+      "label": "evaluation"
+    },
+    {
+      "id": "entity:concept:d6b9437d5e47fc8a",
+      "kind": "Concept",
+      "label": "factual evidence"
+    },
+    {
+      "id": "entity:concept:0598ed2edd7ac4c1",
+      "kind": "Concept",
+      "label": "human review"
+    },
+    {
+      "id": "entity:concept:03d8b63240b63389",
+      "kind": "Concept",
+      "label": "limitations"
+    },
+    {
+      "id": "entity:concept:d779da617b4f56de",
+      "kind": "Concept",
+      "label": "multi-column PDF"
+    },
+    {
+      "id": "entity:concept:1dcbaa2e6be91894",
+      "kind": "Concept",
+      "label": "question answering"
+    },
+    {
+      "id": "entity:concept:f2fd1502c92d0481",
+      "kind": "Concept",
+      "label": "retrieval"
+    },
+    {
+      "id": "entity:concept:6536621ccef18418",
+      "kind": "Concept",
+      "label": "scientific evidence"
+    },
+    {
+      "id": "entity:method:84f632758e405588",
+      "kind": "Method",
+      "label": "FAISS"
+    },
+    {
+      "id": "entity:method:a5b00584244957c4",
+      "kind": "Method",
+      "label": "Sentence-BERT"
+    },
+    {
+      "id": "entity:method:0efdff9fbc0eaa09",
+      "kind": "Method",
+      "label": "citation-aware response"
+    },
+    {
+      "id": "entity:method:252ae60eee7d0451",
+      "kind": "Method",
+      "label": "claim verification"
+    },
+    {
+      "id": "entity:method:3819c26399f1fb82",
+      "kind": "Method",
+      "label": "entity extraction"
+    },
+    {
+      "id": "entity:method:7e628297284f9600",
+      "kind": "Method",
+      "label": "evidence verification"
+    },
+    {
+      "id": "entity:method:01ac78f6bc637adf",
+      "kind": "Method",
+      "label": "keyword retrieval"
+    },
+    {
+      "id": "entity:method:7c5a5646f766524d",
+      "kind": "Method",
+      "label": "semantic retrieval"
+    },
+    {
+      "id": "entity:method:3c2cef88aec51d64",
+      "kind": "Method",
+      "label": "vector embeddings"
+    },
+    {
+      "id": "entity:metric:6838f3db272721f9",
+      "kind": "Metric",
+      "label": "accuracy"
+    },
+    {
+      "id": "entity:metric:b672580d1a0b889a",
+      "kind": "Metric",
+      "label": "recall"
+    },
+    {
+      "id": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "kind": "Paper",
+      "label": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+      "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "filename": "demo_02_evidence_verification.pdf",
+      "year": null,
+      "synthetic_demo": true
+    },
+    {
+      "id": "paper:9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+      "kind": "Paper",
+      "label": "Method Alpha Toy Benchmark: A Synthetic Negative Claim",
+      "paper_id": "9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+      "filename": "demo_04_toy_negative.pdf",
+      "year": null,
+      "synthetic_demo": true
+    },
+    {
+      "id": "paper:430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+      "kind": "Paper",
+      "label": "Method Alpha Toy Benchmark: A Synthetic Positive Claim",
+      "paper_id": "430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+      "filename": "demo_03_toy_positive.pdf",
+      "year": null,
+      "synthetic_demo": true
+    },
+    {
+      "id": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "kind": "Paper",
+      "label": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+      "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "filename": "demo_01_retrieval_qa.pdf",
+      "year": null,
+      "synthetic_demo": true
+    }
+  ],
+  "edges": [
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "claim:0be08faa3b43e12a",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 2,
+          "chunk_number": 3,
+          "quote": "7 Conclusion This synthetic document demonstrates the complete ingestion path from PDF pages to source-indexed chunks."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "claim:206017c3ed279962",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "The follow-up design proposes dense vector embeddings and a citation-aware response generator."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "claim:87e7b6c4d80cb170",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "The word retrieval appears repeatedly so that a reader can test the ResearchLens Search Text feature."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "claim:ae4c4d85f6bccb85",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 2,
+          "chunk_number": 3,
+          "quote": "The design limitations include multi-column PDF extraction, image-only PDFs, inaccurate metadata, and the risk of confusing lexical matching with factual evidence."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "claim:c78e888fa6c48f00",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "1 Introduction Retrieval can help a question-answering system locate passages before it generates a response."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "claim:f3f6d0fb46838a15",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "Neither method alone guarantees that a generated scientific claim is true."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "claim:f4a9cc5ae5263676",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "5 Results Fictional observation: a page-grounded extraction pipeline makes it easier to inspect which PDF page supports each retrieved passage."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "claim:fc8cdcc26e944df4",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "This fictional study describes a basic retrieval pipeline and discusses whether retrieval provenance could improve answer inspection."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:concept:03d8b63240b63389",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…PDF page supports each retrieved passage. This is an illustrative software feature, not an experimental result. 6 Limitations ResearchLens synthetic demonstration — NOT a real research paper"
+        },
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 2,
+          "quote": "…PDF page supports each retrieved passage. This is an illustrative software feature, not an experimental result. 6 Limitations ResearchLens synthetic demonstration — NOT a real research paper 1"
+        },
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 2,
+          "chunk_number": 3,
+          "quote": "The design limitations include multi-column PDF extraction, image-only PDFs, inaccurate metadata, and the risk of confusing lexical match…"
+        }
+      ],
+      "mention_count": 3
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:concept:0598ed2edd7ac4c1",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 2,
+          "chunk_number": 3,
+          "quote": "…xtraction, image-only PDFs, inaccurate metadata, and the risk of confusing lexical matching with factual evidence. Human review remains necessary. 7 Conclusion This synthetic document demonstrates the complete ingestion path from PDF pages to…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:concept:1dcbaa2e6be91894",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study ResearchLens Demo Team FICTIONAL DEMO — NOT FOR SCIENTIFIC CITATION Abstract This fict…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:concept:6536621ccef18418",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…ction. All numbers and findings in this document are invented for software demonstrations and must not be cited as scientific evidence. 1 Introduction Retrieval can help a question-answering system locate passages before it generates a response. Thi…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:concept:9b65a80b0dbb7c65",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…d retrieval from semantic retrieval. Keyword search looks for exact words and semantic retrieval ranks passages by embedding similarity. Neither method alone guarantees that a generated scientific claim is true. 3 Methodology The fictional…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:concept:c8c77a5df9418fa5",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…ntic retrieval ranks passages by embedding similarity. Neither method alone guarantees that a generated scientific claim is true. 3 Methodology The fictional baseline divides a document into short text chunks, assigns a page reference…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:concept:d6b9437d5e47fc8a",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 2,
+          "chunk_number": 3,
+          "quote": "…multi-column PDF extraction, image-only PDFs, inaccurate metadata, and the risk of confusing lexical matching with factual evidence. Human review remains necessary. 7 Conclusion This synthetic document demonstrates the complete ingestion path fro…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:concept:d779da617b4f56de",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 2,
+          "chunk_number": 3,
+          "quote": "The design limitations include multi-column PDF extraction, image-only PDFs, inaccurate metadata, and the risk of confusing lexical matching with factual evidence…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:concept:f2fd1502c92d0481",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study ResearchLens Demo Team FICTIONAL DEMO — NOT FOR SCIENTIFI…"
+        },
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 2,
+          "chunk_number": 3,
+          "quote": "…tes the complete ingestion path from PDF pages to source-indexed chunks. The next milestone will evaluate semantic retrieval with Sentence-BERT and FAISS. ResearchLens synthetic demonstration — NOT a real research paper 2"
+        }
+      ],
+      "mention_count": 2
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:method:01ac78f6bc637adf",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…er examines a prototype retrieval-assisted question-answering workflow. Its only purpose is to test PDF ingestion, keyword retrieval, page traceability, and metadata extraction. All numbers and findings in this document are invented for software d…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:method:0efdff9fbc0eaa09",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…nk, and uses a literal string-matching retrieval step. The follow-up design proposes dense vector embeddings and a citation-aware response generator. ResearchLens v0.1 implements the first stage only. 4 Experiments A hypothetical test collection of 12 d…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:method:3c2cef88aec51d64",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…ge reference to each chunk, and uses a literal string-matching retrieval step. The follow-up design proposes dense vector embeddings and a citation-aware response generator. ResearchLens v0.1 implements the first stage only. 4 Experiments A hypoth…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:method:7c5a5646f766524d",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…feature. 2 Related Work For demonstration purposes, the literature discussion distinguishes keyword retrieval from semantic retrieval. Keyword search looks for exact words and semantic retrieval ranks passages by embedding similarity. Neither metho…"
+        },
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 2,
+          "chunk_number": 3,
+          "quote": "…demonstrates the complete ingestion path from PDF pages to source-indexed chunks. The next milestone will evaluate semantic retrieval with Sentence-BERT and FAISS. ResearchLens synthetic demonstration — NOT a real research paper 2"
+        }
+      ],
+      "mention_count": 2
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:method:84f632758e405588",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 2,
+          "chunk_number": 3,
+          "quote": "…rom PDF pages to source-indexed chunks. The next milestone will evaluate semantic retrieval with Sentence-BERT and FAISS. ResearchLens synthetic demonstration — NOT a real research paper 2"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:method:a5b00584244957c4",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 2,
+          "chunk_number": 3,
+          "quote": "…e ingestion path from PDF pages to source-indexed chunks. The next milestone will evaluate semantic retrieval with Sentence-BERT and FAISS. ResearchLens synthetic demonstration — NOT a real research paper 2"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+      "target": "entity:metric:b672580d1a0b889a",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "36733ac3ca44899b4eb72cff406164020a962efabc58ab173b37a44495562f7c",
+          "title": "Retrieval-Augmented Question Answering: A Synthetic Baseline Study",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…laceholder material. It is not a real benchmark or a scientific experiment. The comparison would examine retrieval recall, the ability to locate relevant passages, and the correctness of page citations. 5 Results Fictional observation:…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+      "target": "claim:16a01198bd54bdc7",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+          "title": "Method Alpha Toy Benchmark: A Synthetic Positive Claim",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "FICTIONAL SOFTWARE DEMO - NOT SCIENTIFIC EVIDENCE Method Alpha Toy Benchmark: A Synthetic Positive Claim Abstract This purely invented document demonstrates how ResearchLens matches and compares claims from separate PDFs."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+      "target": "claim:2d8524d591d5cf4e",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+          "title": "Method Alpha Toy Benchmark: A Synthetic Positive Claim",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "3 Results Our fictional experiment reports that Method Alpha improves accuracy by 10 points versus Baseline B on Dataset Z under Setup S."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+      "target": "entity:concept:03d8b63240b63389",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+          "title": "Method Alpha Toy Benchmark: A Synthetic Positive Claim",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…xperiment reports that Method Alpha improves accuracy by 10 points versus Baseline B on Dataset Z under Setup S. 4 Limitations This example contains no empirical evidence, no real measurements, no methodological evaluation, and no claim of s…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+      "target": "entity:concept:6536621ccef18418",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+          "title": "Method Alpha Toy Benchmark: A Synthetic Positive Claim",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "FICTIONAL SOFTWARE DEMO - NOT SCIENTIFIC EVIDENCE Method Alpha Toy Benchmark: A Synthetic Positive Claim Abstract This purely invented document demonstrates how Res…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+      "target": "entity:concept:927bcc0b11cb6f9e",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+          "title": "Method Alpha Toy Benchmark: A Synthetic Positive Claim",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…under Setup S. 4 Limitations This example contains no empirical evidence, no real measurements, no methodological evaluation, and no claim of scientific validity. 5 Conclusion The synthetic positive finding is included solely to test wheth…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+      "target": "entity:concept:c8c77a5df9418fa5",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+          "title": "Method Alpha Toy Benchmark: A Synthetic Positive Claim",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "FICTIONAL SOFTWARE DEMO - NOT SCIENTIFIC EVIDENCE Method Alpha Toy Benchmark: A Synthetic Positive Claim Abstract This purely invented document demonstrates how ResearchLens matches and compares claims from separate PDF…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+      "target": "entity:metric:6838f3db272721f9",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "430323e6526e4c34f762bfd7ef9db82558ead72d0c69b1282053458e01b92e1f",
+          "title": "Method Alpha Toy Benchmark: A Synthetic Positive Claim",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…amed Method Alpha, and a made-up Baseline B. 3 Results Our fictional experiment reports that Method Alpha improves accuracy by 10 points versus Baseline B on Dataset Z under Setup S. 4 Limitations This example contains no empirical eviden…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+      "target": "claim:2bfdd8dfc93d6e3b",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+          "title": "Method Alpha Toy Benchmark: A Synthetic Negative Claim",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "FICTIONAL SOFTWARE DEMO - NOT SCIENTIFIC EVIDENCE Method Alpha Toy Benchmark: A Synthetic Negative Claim Abstract This purely invented document demonstrates how ResearchLens matches and compares claims from separate PDFs."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+      "target": "claim:42b942a8a4d2da93",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+          "title": "Method Alpha Toy Benchmark: A Synthetic Negative Claim",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "3 Results Our fictional experiment reports that Method Alpha reduces accuracy by 10 points versus Baseline B on Dataset Z under Setup S."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+      "target": "entity:concept:03d8b63240b63389",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+          "title": "Method Alpha Toy Benchmark: A Synthetic Negative Claim",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…experiment reports that Method Alpha reduces accuracy by 10 points versus Baseline B on Dataset Z under Setup S. 4 Limitations This example contains no empirical evidence, no real measurements, no methodological evaluation, and no claim of s…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+      "target": "entity:concept:6536621ccef18418",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+          "title": "Method Alpha Toy Benchmark: A Synthetic Negative Claim",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "FICTIONAL SOFTWARE DEMO - NOT SCIENTIFIC EVIDENCE Method Alpha Toy Benchmark: A Synthetic Negative Claim Abstract This purely invented document demonstrates how Res…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+      "target": "entity:concept:927bcc0b11cb6f9e",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+          "title": "Method Alpha Toy Benchmark: A Synthetic Negative Claim",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…under Setup S. 4 Limitations This example contains no empirical evidence, no real measurements, no methodological evaluation, and no claim of scientific validity. 5 Conclusion The synthetic negative finding is included solely to test wheth…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+      "target": "entity:concept:c8c77a5df9418fa5",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+          "title": "Method Alpha Toy Benchmark: A Synthetic Negative Claim",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "FICTIONAL SOFTWARE DEMO - NOT SCIENTIFIC EVIDENCE Method Alpha Toy Benchmark: A Synthetic Negative Claim Abstract This purely invented document demonstrates how ResearchLens matches and compares claims from separate PDF…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+      "target": "entity:metric:6838f3db272721f9",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "9949300636e2a3b02cb1e3769eac02ee3644fe7678caa7be9853128e9711892e",
+          "title": "Method Alpha Toy Benchmark: A Synthetic Negative Claim",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…named Method Alpha, and a made-up Baseline B. 3 Results Our fictional experiment reports that Method Alpha reduces accuracy by 10 points versus Baseline B on Dataset Z under Setup S. 4 Limitations This example contains no empirical eviden…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "claim:383de0e5b6e4802a",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "5 Discussion When two studies use different datasets, they may report different outcomes without directly contradicting each other."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "claim:424efa156ff6e4da",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "It proposes separating entity extraction from claim verification."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "claim:6a7e40d9f6c0eb99",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "1 Introduction A document intelligence platform should allow users to check the source of every generated answer."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "claim:8459c3795f8d9010",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "A responsible contradiction detector should compare methods, metrics, and experimental conditions."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "claim:9caafa4bdc783164",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "It illustrates how results tables should link to their original text and experimental conditions."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "claim:a07686c09e6f0f93",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 2,
+          "chunk_number": 2,
+          "quote": "Limitations include missing sections, nonstandard PDF layout, biased retrieval samples, and a limited paper collection."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "claim:bd102140d7833dda",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 2,
+          "chunk_number": 2,
+          "quote": "Identifying a gap within uploaded papers cannot prove global research novelty."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "claim:c851f7483af5d738",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "Retrieval is treated as an evidence selection step, not a guarantee of truth."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "claim:e026c6db1dce2708",
+      "relation": "CONTAINS_CANDIDATE_CLAIM",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 2,
+          "chunk_number": 2,
+          "quote": "7 Conclusion A future retrieval-based assistant could combine document evidence with graph relationships and human-checkable citations."
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "entity:concept:03d8b63240b63389",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…g each other. A responsible contradiction detector should compare methods, metrics, and experimental conditions. 6 Limitations ResearchLens synthetic demonstration — NOT a real research paper 1"
+        },
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 2,
+          "chunk_number": 2,
+          "quote": "Limitations include missing sections, nonstandard PDF layout, biased retrieval samples, and a limited paper collection. Identi…"
+        }
+      ],
+      "mention_count": 2
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "entity:concept:487a4fefc0db040d",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…nt inspection, and keyword search. The paper is entirely synthetic and is not a real publication. 1 Introduction A document intelligence platform should allow users to check the source of every generated answer. Evidence verification is relevant when…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "entity:concept:927bcc0b11cb6f9e",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…xtraction from claim verification. Retrieval is treated as an evidence selection step, not a guarantee of truth. 3 Evaluation The proposed evaluation would score correct evidence retrieval and ask human annotators whether a candidate claim…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "entity:concept:c8c77a5df9418fa5",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…ecially if the claims were observed under different conditions. 2 Methodology This fictional methodology records a claim, a matching evidence passage, an associated dataset name, and a source page. It proposes separating entity extract…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "entity:concept:cc79aceda5998aca",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…se different datasets, they may report different outcomes without directly contradicting each other. A responsible contradiction detector should compare methods, metrics, and experimental conditions. 6 Limitations ResearchLens synthetic demons…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "entity:concept:f2fd1502c92d0481",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "Evidence Verification in Retrieval Systems: A Synthetic Comparison ResearchLens Demo Team FICTIONAL DEMO — NOT FOR SCIENTIFIC CITATION Abstract This…"
+        },
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 2,
+          "chunk_number": 2,
+          "quote": "Limitations include missing sections, nonstandard PDF layout, biased retrieval samples, and a limited paper collection. Identifying a gap within uploaded papers cannot prove global research nov…"
+        }
+      ],
+      "mention_count": 2
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "entity:method:252ae60eee7d0451",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…ing evidence passage, an associated dataset name, and a source page. It proposes separating entity extraction from claim verification. Retrieval is treated as an evidence selection step, not a guarantee of truth. 3 Evaluation The proposed evaluatio…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "entity:method:3819c26399f1fb82",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…ecords a claim, a matching evidence passage, an associated dataset name, and a source page. It proposes separating entity extraction from claim verification. Retrieval is treated as an evidence selection step, not a guarantee of truth. 3 Evaluatio…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "entity:method:7e628297284f9600",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "Evidence Verification in Retrieval Systems: A Synthetic Comparison ResearchLens Demo Team FICTIONAL DEMO — NOT FOR SCIENTIFIC CITATION A…"
+        }
+      ],
+      "mention_count": 1
+    },
+    {
+      "source": "paper:d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+      "target": "entity:metric:6838f3db272721f9",
+      "relation": "MENTIONS",
+      "evidence": [
+        {
+          "paper_id": "d0f146b41cc2e128c6d0937d97d899145f26f4dda2d1297f3abe21b1bcd8191a",
+          "title": "Evidence Verification in Retrieval Systems: A Synthetic Comparison",
+          "page_number": 1,
+          "chunk_number": 1,
+          "quote": "…tator study was carried out for this synthetic example. 4 Results This section intentionally contains no empirical accuracy claims. It illustrates how results tables should link to their original text and experimental conditions. 5 Discus…"
+        }
+      ],
+      "mention_count": 1
+    }
+  ],
+  "stats": {
+    "papers": 4,
+    "entities": 23,
+    "candidate_claims": 21,
+    "edges": 57
+  }
+}

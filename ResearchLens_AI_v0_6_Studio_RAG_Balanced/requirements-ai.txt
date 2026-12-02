@@ -1,0 +1,6 @@
+# Optional v0.2 ML dependencies (the v0.1 app works without them).
+# First run downloads the publicly available embedding model.
+# On macOS use Python 3.11 or 3.12 when possible.
+sentence-transformers>=3.4,<6.0
+faiss-cpu>=1.10,<2.0
+numpy>=1.26,<3.0
